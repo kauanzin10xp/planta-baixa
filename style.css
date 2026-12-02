@@ -1,0 +1,263 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    background: #f1f3f6;
+    color: #263244;
+}
+
+/* CABEÇALHO */
+
+.cabecalho {
+    background: #20334d;
+    color: white;
+    text-align: center;
+    padding: 28px 16px;
+}
+
+.cabecalho h1 {
+    font-size: 30px;
+    margin-bottom: 8px;
+}
+
+.cabecalho p {
+    color: #dce5ef;
+}
+
+/* CONTEÚDO */
+
+.container {
+    width: min(940px, 94%);
+    margin: 30px auto;
+}
+
+.cartao-planta,
+.painel-informacoes {
+    background: white;
+    padding: 24px;
+    border-radius: 12px;
+    box-shadow: 0 4px 16px rgba(25, 42, 62, 0.08);
+}
+
+.cartao-planta h2 {
+    margin-bottom: 8px;
+}
+
+.instrucao {
+    color: #657184;
+    margin-bottom: 18px;
+}
+
+/* IMAGEM DA PLANTA */
+
+.planta {
+    position: relative;
+    width: 100%;
+    max-width: 600px;
+    margin: auto;
+}
+
+.planta img {
+    display: block;
+    width: 100%;
+    height: auto;
+}
+
+/* ÁREAS CLICÁVEIS */
+
+.comodo {
+    position: absolute;
+    display: block;
+    border: 2px solid transparent;
+    border-radius: 3px;
+    transition: 0.2s;
+}
+
+/* POSIÇÃO DOS CÔMODOS */
+
+.reunioes {
+    left: 0%;
+    top: 0%;
+    width: 39.15%;
+    height: 45%;
+}
+
+.banheiro {
+    left: 39.15%;
+    top: 0%;
+    width: 21.70%;
+    height: 45%;
+}
+
+.recepcao {
+    left: 60.85%;
+    top: 0%;
+    width: 39.15%;
+    height: 45%;
+}
+
+.escritorio {
+    left: 0%;
+    top: 45%;
+    width: 50.97%;
+    height: 55%;
+}
+
+.copa {
+    left: 50.97%;
+    top: 45%;
+    width: 49.03%;
+    height: 55%;
+}
+
+/* EFEITO AO PASSAR O MOUSE */
+
+.comodo:hover,
+.comodo:focus-visible {
+    background: rgba(255, 255, 255, 0.30);
+    border: 3px solid white;
+    outline: 2px solid #20334d;
+    outline-offset: -5px;
+    cursor: pointer;
+}
+
+/* LEGENDA */
+
+.legenda {
+    margin: 24px auto 0;
+    text-align: center;
+}
+
+.legenda h3 {
+    font-size: 15px;
+    margin-bottom: 14px;
+}
+
+.itens-legenda {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 12px 22px;
+}
+
+.itens-legenda span {
+    display: flex;
+    align-items: center;
+    gap: 7px;
+    font-size: 13px;
+    color: #4c5869;
+}
+
+.amostra {
+    display: inline-block;
+    width: 17px;
+    height: 17px;
+    border: 1px solid #777;
+    border-radius: 2px;
+}
+
+/* CORES DAS CATEGORIAS */
+
+.moveis {
+    background: #bd9874;
+}
+
+.eletronicos {
+    background: #333333;
+}
+
+.hidraulica {
+    background: #42b9db;
+}
+
+.portas {
+    background: #f5c542;
+}
+
+/* INFORMAÇÕES DOS CÔMODOS */
+
+.painel-informacoes {
+    margin-top: 22px;
+    min-height: 210px;
+}
+
+.info {
+    display: none;
+}
+
+.info:target {
+    display: block;
+}
+
+.painel-informacoes:has(.info:target) .inicio {
+    display: none;
+}
+
+.info h2 {
+    color: #20334d;
+    margin-bottom: 12px;
+}
+
+.info h3 {
+    margin: 18px 0 9px;
+    font-size: 16px;
+}
+
+.info p {
+    color: #566174;
+    line-height: 1.7;
+}
+
+.info ul {
+    padding-left: 22px;
+    color: #394456;
+    line-height: 1.9;
+}
+
+/* RODAPÉ */
+
+footer {
+    margin-top: 35px;
+    padding: 20px;
+    text-align: center;
+    background: #20334d;
+    color: white;
+    font-size: 13px;
+}
+
+/* RESPONSIVIDADE */
+
+@media (max-width: 600px) {
+
+    .cabecalho h1 {
+        font-size: 23px;
+    }
+
+    .container {
+        margin: 16px auto;
+    }
+
+    .cartao-planta,
+    .painel-informacoes {
+        padding: 16px;
+    }
+
+    .itens-legenda {
+        justify-content: flex-start;
+    }
+
+    .itens-legenda span {
+        font-size: 11px;
+    }
+
+}
+
+
+
+

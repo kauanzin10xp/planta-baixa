@@ -1,0 +1,193 @@
+
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Planta Baixa da Empresa</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <header class="cabecalho">
+        <h1>Planta Baixa da Empresa</h1>
+        <p>Conheça os espaços e a organização da nossa empresa.</p>
+    </header>
+
+    <main class="container">
+
+        <section class="cartao-planta">
+
+            <h2>Conheça nossa estrutura</h2>
+            <p class="instrucao">
+                Clique em um dos cômodos da planta para ver as informações.
+            </p>
+
+            <div class="planta">
+
+                <img src="planta.png"
+                     alt="Planta baixa da empresa">
+
+                <!-- CÔMODOS CLICÁVEIS -->
+
+                <a class="comodo reunioes"
+                   href="#reunioes"
+                   aria-label="Sala de reuniões"></a>
+
+                <a class="comodo banheiro"
+                   href="#banheiro"
+                   aria-label="Banheiro"></a>
+
+                <a class="comodo recepcao"
+                   href="#recepcao"
+                   aria-label="Recepção"></a>
+
+                <a class="comodo escritorio"
+                   href="#escritorio"
+                   aria-label="Escritório"></a>
+
+                <a class="comodo copa"
+                   href="#copa"
+                   aria-label="Copa"></a>
+
+            </div>
+
+            <!-- LEGENDA FORA DA PLANTA -->
+
+            <div class="legenda">
+
+                <h3>Legenda: categorias dos objetos</h3>
+
+                <div class="itens-legenda">
+                    <span><i class="amostra moveis"></i>Móveis</span>
+
+                    <span>
+                        <i class="amostra eletronicos"></i>
+                        Eletrodomésticos e eletrônicos
+                    </span>
+
+                    <span>
+                        <i class="amostra hidraulica"></i>
+                        Hidráulica
+                    </span>
+
+                    <span><i class="amostra portas"></i>Portas</span>
+                </div>
+
+            </div>
+
+        </section>
+
+        <!-- INFORMAÇÕES DOS CÔMODOS -->
+
+        <section class="painel-informacoes">
+
+            <article class="info inicio">
+                <h2>Bem-vindo à nossa empresa!</h2>
+
+                <p>
+                    Selecione um cômodo na planta para conhecer
+                    sua função e os objetos que fazem parte dele.
+                </p>
+            </article>
+
+            <article class="info" id="recepcao">
+                <h2>Recepção</h2>
+
+                <p>
+                    Ambiente de entrada, acolhimento e atendimento
+                    dos clientes e visitantes.
+                </p>
+
+                <h3>Objetos por categoria:</h3>
+
+                <ul>
+                    <li><strong>Móveis:</strong> balcão de atendimento, sofá e cadeira.</li>
+                    <li><strong>Eletrônicos:</strong> computador.</li>
+                    <li><strong>Portas:</strong> porta de entrada.</li>
+                </ul>
+            </article>
+
+            <article class="info" id="escritorio">
+                <h2>Escritório</h2>
+
+                <p>
+                    Espaço utilizado pelos funcionários para
+                    atividades administrativas e trabalhos.
+                </p>
+
+                <h3>Objetos por categoria:</h3>
+
+                <ul>
+                    <li><strong>Móveis:</strong> 4 mesas, cadeiras e armário.</li>
+                    <li><strong>Eletrônicos:</strong> computadores e impressora.</li>
+                </ul>
+            </article>
+
+            <article class="info" id="reunioes">
+                <h2>Sala de reuniões</h2>
+
+                <p>
+                    Ambiente destinado a reuniões, conversas
+                    em equipe e apresentações.
+                </p>
+
+                <h3>Objetos por categoria:</h3>
+
+                <ul>
+                    <li><strong>Móveis:</strong> mesa de reunião e 6 cadeiras.</li>
+                    <li><strong>Eletrônicos:</strong> televisão (TV).</li>
+                    <li><strong>Portas:</strong> porta de acesso.</li>
+                </ul>
+            </article>
+
+            <article class="info" id="copa">
+                <h2>Copa</h2>
+
+                <p>
+                    Espaço reservado para refeições e pausas
+                    dos funcionários.
+                </p>
+
+                <h3>Objetos por categoria:</h3>
+
+                <ul>
+                    <li><strong>Móveis:</strong> mesa.</li>
+                    <li><strong>Eletrônicos:</strong> geladeira e micro-ondas.</li>
+                    <li><strong>Hidráulica:</strong> pia.</li>
+                    <li><strong>Portas:</strong> porta de acesso.</li>
+                </ul>
+            </article>
+
+            <article class="info" id="banheiro">
+                <h2>Banheiro</h2>
+
+                <p>
+                    Ambiente destinado à higiene pessoal
+                    dos funcionários e visitantes.
+                </p>
+
+                <h3>Objetos por categoria:</h3>
+
+                <ul>
+                    <li><strong>Hidráulica:</strong> vaso sanitário e pia.</li>
+                    <li><strong>Portas:</strong> porta de acesso.</li>
+                </ul>
+            </article>
+
+        </section>
+
+    </main>
+
+    <footer>
+        <p>Projeto escolar — Planta Baixa da Empresa | HTML e CSS</p>
+    </footer>
+
+</body>
+</html>
+
+
+
+
+
